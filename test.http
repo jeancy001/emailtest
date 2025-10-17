@@ -1,0 +1,9 @@
+
+POST http://localhost:5000/api/send-email
+Content-Type:  application/json
+
+{
+  "to": "jeancympoy24@gmail.com",
+  "subject": "Deployment Test",
+  "message": "This email was sent from the live API!"
+}
