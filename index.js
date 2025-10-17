@@ -13,7 +13,9 @@ const PORT = process.env.PORT || 5000;
 
 // Transporter configuration
 const transporter = nodemailer.createTransport({
-  service: "gmail",
+  host: "smtp.gmail.com",
+  port: 587, 
+  secure: false,
   auth: {
     user: EMAIL_USER,
     pass: EMAIL_PASS,
